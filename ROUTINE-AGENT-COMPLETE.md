@@ -46,6 +46,12 @@ Sont écartés : marchés de pur matériel, travaux, nettoyage, sécurité physi
 4. Sorties intermédiaires dans `data-brute/` (`boamp_brut.json`, `pertinents*.json`, `rejetes*.json`, `ted_notices.json`).
 5. Sorties propres à la racine : `collecte-*.json` et `collecte-*.md` du jour.
 
+## Mise à jour des priorités
+
+- Les priorités recommandées (P1 / P2 / P3) sont **recalculées à chaque scraping quotidien**, juste après le rafraîchissement de 08:12 : les avis expirés sortent, les nouveaux avis forts entrent, les rangs sont refaits selon les mêmes critères (périmètre solo, vraie prestation digitale, temps restant avant la date limite, pondération technique/prix quand elle est publiée).
+- À chaque changement de classement, le fichier `PRIORITES-RECOMMANDEES.md` est mis à jour **et republié sur GitHub** dans la foulée (dépôt public louanbardou/opportunites-business). S'il n'y a aucun changement, le fichier n'est pas retouché.
+- La routine dédiée est `opportunites-priorites-github-daily`, quotidienne vers 09:00 (Europe/Paris), après le scraping.
+
 ## Règles de tri et de mise en avant
 
 - Un avis déjà présent dans le registre n'est jamais réinséré : contrôle par identifiant BOAMP / TED.
