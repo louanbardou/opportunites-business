@@ -65,25 +65,25 @@ Sont écartés : marchés de pur matériel, travaux, nettoyage, sécurité physi
 - Badge « Limite » quand la part service est faible ou le périmètre ambigu (ex. licences + expertise, expertise sur un outil précis type QlikSense).
 - Aucun montant n'est inventé : quand l'avis ne publie pas d'estimation, le champ reste vide et seuls des ordres de grandeur de marché peuvent être donnés à part, présentés comme tels.
 
-## Top actuel (24 décembre 2026, 17 entrées)
+## Top actuel (24 décembre 2026, 13 entrées — après filtre « remote intégral »)  
 
-1. Decoset / Hall 9 — 18/01/2027
-2. Var Habitat — 25/01/2027
-3. Musée de l'Armée — 14/01/2027
-4. EPLEFPA Besançon — 15/01/2027
-5. EPT Plaine Commune « Bien VU », évolutions applicatives + MCO — 28/01/2027
-6. AGS, expertise DATA (60 % technique / 40 % prix) — 21/01/2027
-7. CDT Savoie — 14/01/2027
-8. Rennes — 15/01/2027
-9. Aveyron — 18/01/2027
-10. Arts Décoratifs PWA — 18/01/2027
-11. Cannes Seniors — 21/01/2027
-12. Creuse — 21/01/2027
-13. Agence de l'eau SIG — 25/01/2027
-14. Roannais — 26/01/2027
-15. Ferney-Voltaire — 26/01/2027
-16. CSTB — 15/01/2027
-17. RIVAGE / La Rochelle — 27/01/2027
+Critère ajouté le 24 décembre 2026 : aucun déplacement, aucun présentiel. Vérification sur le texte intégral des avis BOAMP. Écartées : CSTB et Creuse (prestations sur site écrites dans l'avis, incompatibles), Decoset / Hall 9 (réunions et formations à Balma / Toulouse, risque fort), Aveyron (audition obligatoire, modalité non précisée). 
+
+1. Var Habitat — 25/01/2027
+2. Musée de l'Armée — 14/01/2027
+3. EPLEFPA Besançon — 15/01/2027
+4. EPT Plaine Commune « Bien VU », évolutions applicatives + MCO — 28/01/2027
+5. AGS, expertise DATA (60 % technique / 40 % prix) — 21/01/2027
+6. CDT Savoie — 14/01/2027
+7. Rennes — 15/01/2027
+8. Arts Décoratifs PWA — 18/01/2027
+9. Cannes Seniors — 21/01/2027
+10. Agence de l'eau SIG — 25/01/2027
+11. Roannais — 26/01/2027
+12. Ferney-Voltaire — 26/01/2027
+13. RIVAGE / La Rochelle — 27/01/2027
+
+Aucun des 13 avis n'autorise explicitement le télétravail : pour chacune, la clause de présence du DCE reste la vérification prioritaire avant rédaction du dossier.
 
 ## Pièces généralement demandées (rappel pour la candidature)
 
